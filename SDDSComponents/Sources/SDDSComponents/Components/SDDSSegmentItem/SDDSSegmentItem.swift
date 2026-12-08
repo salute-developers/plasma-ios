@@ -177,6 +177,7 @@ extension SDDSSegmentItem {
                     isHovered: false,
                     isSelected: isSelected
                 )
+                .compositingGroup()
                 .padding(.leading, appearance.size.iconHorizontalGap)
             } else {
                 counter

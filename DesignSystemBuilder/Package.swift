@@ -38,6 +38,17 @@ let package = Package(
             path: "SDDSThemeCore/Sources/SDDSThemeCore",
             sources: ["Tokens/TypographyToken.swift"]
         ),
+        .target(
+            name: "ThemeCoreStatefulValues",
+            path: "SDDSThemeCore/Sources/SDDSThemeCore/Common",
+            exclude: ["ThemeStyle.swift"],
+            sources: ["StatefulValue.swift"]
+        ),
+        .testTarget(
+            name: "ThemeCoreStatefulValuesTests",
+            dependencies: ["ThemeCoreStatefulValues"],
+            path: "ThemeCoreStatefulValuesTests"
+        ),
         // Генерация тем: токены, вариации компонентов, info-артефакты.
         .target(
             name: "DesignSystemBuilderCore",
@@ -49,7 +60,9 @@ let package = Package(
             ],
             path: "DesignSystemBuilderCore",
             exclude: ["DesignSystemBuilderCore.docc"],
-            resources: [.process("Stencil")]
+            // Шаблоны вшиваются в код, а не кладутся в ресурсный бандл: релиз — один бинарь,
+            // `Bundle.module` рядом с ним не найдёт `DesignSystemBuilder_DesignSystemBuilderCore.bundle`.
+            resources: [.embedInCode("Stencil")]
         ),
         // Документационный бандл: скан `// @DocSample`, рендер маркеров, layout.
         .target(
@@ -73,6 +86,7 @@ let package = Package(
             name: "DesignSystemBuilderCoreTests",
             dependencies: [
                 "DesignSystemBuilderCore",
+                "ThemeCoreStatefulValues",
                 .product(name: "OHHTTPStubs", package: "OHHTTPStubs"),
                 .product(name: "OHHTTPStubsSwift", package: "OHHTTPStubs")
             ],
