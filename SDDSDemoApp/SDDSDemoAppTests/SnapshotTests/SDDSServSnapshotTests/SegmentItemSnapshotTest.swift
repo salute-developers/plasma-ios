@@ -44,6 +44,6 @@ final class SegmentItemSnapshotTest: SDDSServThemeTestCase {
     @MainActor
     func testSegmentItemSizeDisabled() async throws {
         let appearance = SegmentItem.l.primary.appearance
-        try await runSnapshotTest(view: SegmentItemSizeDisabled(segmentItemAppearance: appearance))
+        try await runSnapshotTest(view: SegmentItemSizeDisabled(segmentItemAppearance: appearance, counterText: "123"))
     }
 }

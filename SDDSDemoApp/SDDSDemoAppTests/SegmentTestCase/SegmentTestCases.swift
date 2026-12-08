@@ -102,6 +102,7 @@ struct SegmentItemSizeXsCounter: View {
 
 struct SegmentItemSizeDisabled: View {
     var segmentItemAppearance: SegmentItemAppearance
+    var counterText: String = ""
     
     var body: some View {
         SDDSSegmentItem(
@@ -112,9 +113,7 @@ struct SegmentItemSizeDisabled: View {
             isSelected: true,
             counterEnabled: true,
             appearance: segmentItemAppearance,
-            counterText: "",
-            counter: {},
-            action: {}
+            counterText: counterText
         )
     }
 }
