@@ -175,10 +175,25 @@ jobs:
           scripts/extract-jira-ids.sh "${{ steps.changelog.outputs.pull_requests }}"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          JIRA_BASE_URL: ${{ vars.JIRA_BASE_URL }}
+          JIRA_TOKEN: ${{ secrets.JIRA_TOKEN }}
 
-      - name: Send MM
+      - name: Configure release webhook CA
+        id: webhook_ca
+        if: inputs.create_jira_task && vars.RELEASE_WEBHOOK_CA_PEM != ''
+        env:
+          CA_PEM: ${{ vars.RELEASE_WEBHOOK_CA_PEM }}
+        run: |
+          ca_file="$RUNNER_TEMP/release-webhook-ca.pem"
+          printf '%s\n' "$CA_PEM" > "$ca_file"
+          openssl x509 -in "$ca_file" -noout
+          echo "path=$ca_file" >> "$GITHUB_OUTPUT"
+
+      - name: Request Jira release task via Mattermost
         uses: mattermost/action-mattermost-notify@master
         if: github.event_name == 'workflow_dispatch' && github.event.inputs.create_jira_task == 'true'
+        env:
+          NODE_EXTRA_CA_CERTS: ${{ steps.webhook_ca.outputs.path }}
         with:
           MATTERMOST_WEBHOOK_URL: ${{ secrets.WEBHOOKS_RELEASE_LF_MM }}
           TEXT: |-
@@ -192,4 +207,4 @@ jobs:
               "distributionLink": "",
               "tasks": ${{ steps.jira_tasks.outputs.jira_ids }},
               "jiraProject": "PLASMA"
-            } 
+            }
