@@ -1014,6 +1014,12 @@ public enum Asset {
   public static let chatHumanOutline16 = ImageAsset(name: "ChatHumanOutline16")
   public static let chatHumanOutline24 = ImageAsset(name: "ChatHumanOutline24")
   public static let chatHumanOutline36 = ImageAsset(name: "ChatHumanOutline36")
+  public static let chatOffFill16 = ImageAsset(name: "ChatOffFill16")
+  public static let chatOffFill24 = ImageAsset(name: "ChatOffFill24")
+  public static let chatOffFill36 = ImageAsset(name: "ChatOffFill36")
+  public static let chatOffOutline16 = ImageAsset(name: "ChatOffOutline16")
+  public static let chatOffOutline24 = ImageAsset(name: "ChatOffOutline24")
+  public static let chatOffOutline36 = ImageAsset(name: "ChatOffOutline36")
   public static let chatOutline16 = ImageAsset(name: "ChatOutline16")
   public static let chatOutline24 = ImageAsset(name: "ChatOutline24")
   public static let chatOutline36 = ImageAsset(name: "ChatOutline36")
@@ -1101,6 +1107,9 @@ public enum Asset {
   public static let closePanelFill16 = ImageAsset(name: "ClosePanelFill16")
   public static let closePanelFill24 = ImageAsset(name: "ClosePanelFill24")
   public static let closePanelFill36 = ImageAsset(name: "ClosePanelFill36")
+  public static let closePanelOutline16 = ImageAsset(name: "ClosePanelOutline16")
+  public static let closePanelOutline24 = ImageAsset(name: "ClosePanelOutline24")
+  public static let closePanelOutline36 = ImageAsset(name: "ClosePanelOutline36")
   public static let closeSquareFill16 = ImageAsset(name: "CloseSquareFill16")
   public static let closeSquareFill24 = ImageAsset(name: "CloseSquareFill24")
   public static let closeSquareFill36 = ImageAsset(name: "CloseSquareFill36")
@@ -1746,6 +1755,12 @@ public enum Asset {
   public static let fileCheckOutline16 = ImageAsset(name: "FileCheckOutline16")
   public static let fileCheckOutline24 = ImageAsset(name: "FileCheckOutline24")
   public static let fileCheckOutline36 = ImageAsset(name: "FileCheckOutline36")
+  public static let fileEditFill16 = ImageAsset(name: "FileEditFill16")
+  public static let fileEditFill24 = ImageAsset(name: "FileEditFill24")
+  public static let fileEditFill36 = ImageAsset(name: "FileEditFill36")
+  public static let fileEditOutline16 = ImageAsset(name: "FileEditOutline16")
+  public static let fileEditOutline24 = ImageAsset(name: "FileEditOutline24")
+  public static let fileEditOutline36 = ImageAsset(name: "FileEditOutline36")
   public static let fileErrorFill16 = ImageAsset(name: "FileErrorFill16")
   public static let fileErrorFill24 = ImageAsset(name: "FileErrorFill24")
   public static let fileErrorFill36 = ImageAsset(name: "FileErrorFill36")
@@ -2265,6 +2280,12 @@ public enum Asset {
   public static let logoutFill16 = ImageAsset(name: "LogoutFill16")
   public static let logoutFill24 = ImageAsset(name: "LogoutFill24")
   public static let logoutFill36 = ImageAsset(name: "LogoutFill36")
+  public static let mAppFill16 = ImageAsset(name: "MAppFill16")
+  public static let mAppFill24 = ImageAsset(name: "MAppFill24")
+  public static let mAppFill36 = ImageAsset(name: "MAppFill36")
+  public static let mAppOutline16 = ImageAsset(name: "MAppOutline16")
+  public static let mAppOutline24 = ImageAsset(name: "MAppOutline24")
+  public static let mAppOutline36 = ImageAsset(name: "MAppOutline36")
   public static let magic16 = ImageAsset(name: "Magic16")
   public static let magic24 = ImageAsset(name: "Magic24")
   public static let magic36 = ImageAsset(name: "Magic36")
@@ -2274,6 +2295,12 @@ public enum Asset {
   public static let magicDailyOutline16 = ImageAsset(name: "MagicDailyOutline16")
   public static let magicDailyOutline24 = ImageAsset(name: "MagicDailyOutline24")
   public static let magicDailyOutline36 = ImageAsset(name: "MagicDailyOutline36")
+  public static let magicOffFill16 = ImageAsset(name: "MagicOffFill16")
+  public static let magicOffFill24 = ImageAsset(name: "MagicOffFill24")
+  public static let magicOffFill36 = ImageAsset(name: "MagicOffFill36")
+  public static let magicOffOutline16 = ImageAsset(name: "MagicOffOutline16")
+  public static let magicOffOutline24 = ImageAsset(name: "MagicOffOutline24")
+  public static let magicOffOutline36 = ImageAsset(name: "MagicOffOutline36")
   public static let magicWand16 = ImageAsset(name: "MagicWand16")
   public static let magicWand24 = ImageAsset(name: "MagicWand24")
   public static let magicWand36 = ImageAsset(name: "MagicWand36")
@@ -2538,6 +2565,12 @@ public enum Asset {
   public static let moneybagOutline16 = ImageAsset(name: "MoneybagOutline16")
   public static let moneybagOutline24 = ImageAsset(name: "MoneybagOutline24")
   public static let moneybagOutline36 = ImageAsset(name: "MoneybagOutline36")
+  public static let mopFill16 = ImageAsset(name: "MopFill16")
+  public static let mopFill24 = ImageAsset(name: "MopFill24")
+  public static let mopFill36 = ImageAsset(name: "MopFill36")
+  public static let mopOutline16 = ImageAsset(name: "MopOutline16")
+  public static let mopOutline24 = ImageAsset(name: "MopOutline24")
+  public static let mopOutline36 = ImageAsset(name: "MopOutline36")
   public static let movementOutline16 = ImageAsset(name: "MovementOutline16")
   public static let movementOutline24 = ImageAsset(name: "MovementOutline24")
   public static let movementOutline36 = ImageAsset(name: "MovementOutline36")
@@ -3807,6 +3840,18 @@ public enum Asset {
   public static let tableRowPinFill16 = ImageAsset(name: "TableRowPinFill16")
   public static let tableRowPinFill24 = ImageAsset(name: "TableRowPinFill24")
   public static let tableRowPinFill36 = ImageAsset(name: "TableRowPinFill36")
+  public static let tabletHorizontalFill16 = ImageAsset(name: "TabletHorizontalFill16")
+  public static let tabletHorizontalFill24 = ImageAsset(name: "TabletHorizontalFill24")
+  public static let tabletHorizontalFill36 = ImageAsset(name: "TabletHorizontalFill36")
+  public static let tabletHorizontalOutline16 = ImageAsset(name: "TabletHorizontalOutline16")
+  public static let tabletHorizontalOutline24 = ImageAsset(name: "TabletHorizontalOutline24")
+  public static let tabletHorizontalOutline36 = ImageAsset(name: "TabletHorizontalOutline36")
+  public static let tabletVerticalFill16 = ImageAsset(name: "TabletVerticalFill16")
+  public static let tabletVerticalFill24 = ImageAsset(name: "TabletVerticalFill24")
+  public static let tabletVerticalFill36 = ImageAsset(name: "TabletVerticalFill36")
+  public static let tabletVerticalOutline16 = ImageAsset(name: "TabletVerticalOutline16")
+  public static let tabletVerticalOutline24 = ImageAsset(name: "TabletVerticalOutline24")
+  public static let tabletVerticalOutline36 = ImageAsset(name: "TabletVerticalOutline36")
   public static let tagBadgeFill16 = ImageAsset(name: "TagBadgeFill16")
   public static let tagBadgeFill24 = ImageAsset(name: "TagBadgeFill24")
   public static let tagBadgeFill36 = ImageAsset(name: "TagBadgeFill36")
@@ -3837,6 +3882,12 @@ public enum Asset {
   public static let textAlignRightOutline16 = ImageAsset(name: "TextAlignRightOutline16")
   public static let textAlignRightOutline24 = ImageAsset(name: "TextAlignRightOutline24")
   public static let textAlignRightOutline36 = ImageAsset(name: "TextAlignRightOutline36")
+  public static let textBoldOutline16 = ImageAsset(name: "TextBoldOutline16")
+  public static let textBoldOutline24 = ImageAsset(name: "TextBoldOutline24")
+  public static let textBoldOutline36 = ImageAsset(name: "TextBoldOutline36")
+  public static let textItalicOutline16 = ImageAsset(name: "TextItalicOutline16")
+  public static let textItalicOutline24 = ImageAsset(name: "TextItalicOutline24")
+  public static let textItalicOutline36 = ImageAsset(name: "TextItalicOutline36")
   public static let textUnderline16 = ImageAsset(name: "TextUnderline16")
   public static let textUnderline24 = ImageAsset(name: "TextUnderline24")
   public static let textUnderline36 = ImageAsset(name: "TextUnderline36")
@@ -3888,6 +3939,12 @@ public enum Asset {
   public static let timerOutline16 = ImageAsset(name: "TimerOutline16")
   public static let timerOutline24 = ImageAsset(name: "TimerOutline24")
   public static let timerOutline36 = ImageAsset(name: "TimerOutline36")
+  public static let toothbrushFill16 = ImageAsset(name: "ToothbrushFill16")
+  public static let toothbrushFill24 = ImageAsset(name: "ToothbrushFill24")
+  public static let toothbrushFill36 = ImageAsset(name: "ToothbrushFill36")
+  public static let toothbrushOutline16 = ImageAsset(name: "ToothbrushOutline16")
+  public static let toothbrushOutline24 = ImageAsset(name: "ToothbrushOutline24")
+  public static let toothbrushOutline36 = ImageAsset(name: "ToothbrushOutline36")
   public static let towTruckFill16 = ImageAsset(name: "TowTruckFill16")
   public static let towTruckFill24 = ImageAsset(name: "TowTruckFill24")
   public static let towTruckFill36 = ImageAsset(name: "TowTruckFill36")
@@ -4091,6 +4148,12 @@ public enum Asset {
   public static let videoRecordFill16 = ImageAsset(name: "VideoRecordFill16")
   public static let videoRecordFill24 = ImageAsset(name: "VideoRecordFill24")
   public static let videoRecordFill36 = ImageAsset(name: "VideoRecordFill36")
+  public static let videoRecordOffFill16 = ImageAsset(name: "VideoRecordOffFill16")
+  public static let videoRecordOffFill24 = ImageAsset(name: "VideoRecordOffFill24")
+  public static let videoRecordOffFill36 = ImageAsset(name: "VideoRecordOffFill36")
+  public static let videoRecordOffOutline16 = ImageAsset(name: "VideoRecordOffOutline16")
+  public static let videoRecordOffOutline24 = ImageAsset(name: "VideoRecordOffOutline24")
+  public static let videoRecordOffOutline36 = ImageAsset(name: "VideoRecordOffOutline36")
   public static let videoRecordOutline16 = ImageAsset(name: "VideoRecordOutline16")
   public static let videoRecordOutline24 = ImageAsset(name: "VideoRecordOutline24")
   public static let videoRecordOutline36 = ImageAsset(name: "VideoRecordOutline36")
@@ -4800,6 +4863,8 @@ public enum IconName: String, Codable, Hashable {
   case chatFill
   case chatHumanFill
   case chatHumanOutline
+  case chatOffFill
+  case chatOffOutline
   case chatOutline
   case chatTranscriptionFill
   case chatTranscriptionOutline
@@ -4829,6 +4894,7 @@ public enum IconName: String, Codable, Hashable {
   case closeCircleFill
   case closeCircleOutline
   case closePanelFill
+  case closePanelOutline
   case closeSquareFill
   case closeSquareOutline
   case cloudDashFill
@@ -5044,6 +5110,8 @@ public enum IconName: String, Codable, Hashable {
   case feedbackCircleFill
   case fileCheckFill
   case fileCheckOutline
+  case fileEditFill
+  case fileEditOutline
   case fileErrorFill
   case fileErrorOutline
   case fileGlassFill
@@ -5217,9 +5285,13 @@ public enum IconName: String, Codable, Hashable {
   case loginFill
   case logout
   case logoutFill
+  case mAppFill
+  case mAppOutline
   case magic
   case magicDailyFill
   case magicDailyOutline
+  case magicOffFill
+  case magicOffOutline
   case magicWand
   case mailClosedFill
   case mailClosedOutline
@@ -5308,6 +5380,8 @@ public enum IconName: String, Codable, Hashable {
   case mobileWavesOutline
   case moneybagFill
   case moneybagOutline
+  case mopFill
+  case mopOutline
   case movementOutline
   case moviesFill
   case moviesOutline
@@ -5731,6 +5805,10 @@ public enum IconName: String, Codable, Hashable {
   case tableRowOutline
   case tableRowPin
   case tableRowPinFill
+  case tabletHorizontalFill
+  case tabletHorizontalOutline
+  case tabletVerticalFill
+  case tabletVerticalOutline
   case tagBadgeFill
   case tagBadgeOutline
   case targetOutline
@@ -5741,6 +5819,8 @@ public enum IconName: String, Codable, Hashable {
   case textAlignCenterOutline
   case textAlignLeftOutline
   case textAlignRightOutline
+  case textBoldOutline
+  case textItalicOutline
   case textUnderline
   case thermometerFill
   case thermometerOutline
@@ -5758,6 +5838,8 @@ public enum IconName: String, Codable, Hashable {
   case timerFastOutline
   case timerFill
   case timerOutline
+  case toothbrushFill
+  case toothbrushOutline
   case towTruckFill
   case towTruckOutline
   case track
@@ -5825,6 +5907,8 @@ public enum IconName: String, Codable, Hashable {
   case videoQuality4K
   case videoQualityHD
   case videoRecordFill
+  case videoRecordOffFill
+  case videoRecordOffOutline
   case videoRecordOutline
   case viewBeautyFill
   case viewBeautyOutline
@@ -6242,6 +6326,8 @@ extension IconName: CaseIterable {
     chatFill
     chatHumanFill
     chatHumanOutline
+    chatOffFill
+    chatOffOutline
     chatOutline
     chatTranscriptionFill
     chatTranscriptionOutline
@@ -6271,6 +6357,7 @@ extension IconName: CaseIterable {
     closeCircleFill
     closeCircleOutline
     closePanelFill
+    closePanelOutline
     closeSquareFill
     closeSquareOutline
     cloudDashFill
@@ -6486,6 +6573,8 @@ extension IconName: CaseIterable {
     feedbackCircleFill
     fileCheckFill
     fileCheckOutline
+    fileEditFill
+    fileEditOutline
     fileErrorFill
     fileErrorOutline
     fileGlassFill
@@ -6659,9 +6748,13 @@ extension IconName: CaseIterable {
     loginFill
     logout
     logoutFill
+    mAppFill
+    mAppOutline
     magic
     magicDailyFill
     magicDailyOutline
+    magicOffFill
+    magicOffOutline
     magicWand
     mailClosedFill
     mailClosedOutline
@@ -6750,6 +6843,8 @@ extension IconName: CaseIterable {
     mobileWavesOutline
     moneybagFill
     moneybagOutline
+    mopFill
+    mopOutline
     movementOutline
     moviesFill
     moviesOutline
@@ -7173,6 +7268,10 @@ extension IconName: CaseIterable {
     tableRowOutline
     tableRowPin
     tableRowPinFill
+    tabletHorizontalFill
+    tabletHorizontalOutline
+    tabletVerticalFill
+    tabletVerticalOutline
     tagBadgeFill
     tagBadgeOutline
     targetOutline
@@ -7183,6 +7282,8 @@ extension IconName: CaseIterable {
     textAlignCenterOutline
     textAlignLeftOutline
     textAlignRightOutline
+    textBoldOutline
+    textItalicOutline
     textUnderline
     thermometerFill
     thermometerOutline
@@ -7200,6 +7301,8 @@ extension IconName: CaseIterable {
     timerFastOutline
     timerFill
     timerOutline
+    toothbrushFill
+    toothbrushOutline
     towTruckFill
     towTruckOutline
     track
@@ -7267,6 +7370,8 @@ extension IconName: CaseIterable {
     videoQuality4K
     videoQualityHD
     videoRecordFill
+    videoRecordOffFill
+    videoRecordOffOutline
     videoRecordOutline
     viewBeautyFill
     viewBeautyOutline
