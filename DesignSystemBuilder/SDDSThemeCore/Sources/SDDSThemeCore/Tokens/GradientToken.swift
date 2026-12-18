@@ -14,13 +14,25 @@ public struct LinearGradient {
 }
 
 public struct RadialGradient {
+    public enum RadiusUnit: Hashable {
+        case points
+        /// Единица равна половине большей стороны области отрисовки. Допустимы значения больше единицы.
+        case relativeToHalfMaxDimension
+    }
+
     public let locations: [CGFloat]
     public let colors: [Color]
     public let center: CGPoint
     public let startRadius: CGFloat
     public let endRadius: CGFloat
+    public let radiusUnit: RadiusUnit
     
     public init(locations: [CGFloat], colors: [Color], center: CGPoint, startRadius: CGFloat, endRadius: CGFloat) {
+        self.init(locations: locations, colors: colors, center: center, startRadius: startRadius, endRadius: endRadius, radiusUnit: .points)
+    }
+
+    public init(locations: [CGFloat], colors: [Color], center: CGPoint, startRadius: CGFloat, endRadius: CGFloat, radiusUnit: RadiusUnit) {
+        self.radiusUnit = radiusUnit
         self.locations = locations
         self.colors = colors
         self.center = center
@@ -70,7 +82,8 @@ public extension RadialGradient {
             colors: colors.map { $0.opacity(opacity) },
             center: center,
             startRadius: startRadius,
-            endRadius: endRadius
+            endRadius: endRadius,
+            radiusUnit: radiusUnit
         )
     }
 }
@@ -189,6 +202,7 @@ extension RadialGradient: Hashable {
         hasher.combine(center.y)
         hasher.combine(startRadius)
         hasher.combine(endRadius)
+        hasher.combine(radiusUnit)
     }
 }
 

@@ -29,7 +29,13 @@ public struct GradientView: View {
             case .linear(let data):
                 data.gradient
             case .radial(let data):
-                data.gradient
+                if data.radiusUnit == .points {
+                    data.gradient
+                } else {
+                    GeometryReader { proxy in
+                        data.gradient(in: proxy.size)
+                    }
+                }
             case .color(let data):
                 data.background
             }

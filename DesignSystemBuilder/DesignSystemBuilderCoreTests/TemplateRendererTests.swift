@@ -23,6 +23,20 @@ final class TemplateRendererTests: XCTestCase {
         }
         return url
     }
+    func testRadialGradientUsesRelativeRadiiInBothColorSchemes() {
+        let layer: [String: Any] = [
+            "kind": "radial", "locations": [0.0, 1.0], "colors": ["#FF0000FF", "#0000FFFF"],
+            "centerX": 0.5, "centerY": 0.5, "startRadius": 0.25, "endRadius": 1.5
+        ]
+        let context = ["json": ["accent": ["light": [layer], "dark": [layer]]]]
+        guard case let .generated(source) = templateRenderer.render(context: context, template: .gradientToken) else {
+            return XCTFail("Could not render a radial token")
+        }
+        for field in ["startRadius: 0.25", "endRadius: 1.5", "radiusUnit: .relativeToHalfMaxDimension"] {
+            XCTAssertEqual(source.components(separatedBy: field).count - 1, 2, field)
+        }
+    }
+
     func testRenderShapesFromJSON_Success() {
         // given
         let template = StencilTemplate.shapeToken

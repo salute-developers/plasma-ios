@@ -23,7 +23,23 @@ public extension LinearGradient {
 }
 
 public extension RadialGradient {
+    /// Использует сохранённые радиусы как точки. Для относительных радиусов используйте gradient(in:).
     var gradient: SwiftUI.RadialGradient {
+        makeGradient(startRadius: startRadius, endRadius: endRadius)
+    }
+
+    /// Преобразует радиусы в точки с учётом текущего размера представления.
+    func gradient(in size: CGSize) -> SwiftUI.RadialGradient {
+        let radii = resolvedRadii(in: size)
+        return makeGradient(startRadius: radii.start, endRadius: radii.end)
+    }
+
+    internal func resolvedRadii(in size: CGSize) -> (start: CGFloat, end: CGFloat) {
+        let scale = radiusUnit == .points ? 1 : max(size.width, size.height) / 2
+        return (startRadius * scale, endRadius * scale)
+    }
+
+    private func makeGradient(startRadius: CGFloat, endRadius: CGFloat) -> SwiftUI.RadialGradient {
         let center = UnitPoint(x: center.x, y: center.y)
         let stops = zip(colors, locations).map { color, location in
             Gradient.Stop(color: color, location: location)
@@ -37,7 +53,6 @@ public extension RadialGradient {
         )
     }
 }
-
 
 public extension AngularGradient {
     var gradient: SwiftUI.AngularGradient {

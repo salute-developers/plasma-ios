@@ -98,8 +98,9 @@ public struct SDDSCircularProgressBar: View {
                     indicatorCircle
                         .stroke(value.gradient, lineWidth: appearance.size.progressThickness)
                 case .radial(let value):
+                    let size = CGSize(width: appearance.size.width, height: appearance.size.height)
                     indicatorCircle
-                        .stroke(value.gradient, lineWidth: appearance.size.progressThickness)
+                        .stroke(value.gradient(in: size), lineWidth: appearance.size.progressThickness)
                 case .color:
                     EmptyView()
                 }
