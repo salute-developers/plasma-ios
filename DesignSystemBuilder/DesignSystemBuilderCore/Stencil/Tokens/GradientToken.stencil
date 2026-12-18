@@ -113,7 +113,8 @@ public extension GradientToken {
                             y: {{ gradient.centerY|ensure_double_non_negative }}
                         ),
                         startRadius: {{ gradient.startRadius|ensure_double_non_negative }},
-                        endRadius: {{ gradient.endRadius|ensure_double_non_negative }}
+                        endRadius: {{ gradient.endRadius|ensure_double_non_negative }},
+                        radiusUnit: .relativeToHalfMaxDimension
                     )
                     {%- elif gradient.kind == "angular" %}
                     AngularGradient(
@@ -176,7 +177,8 @@ public extension GradientToken {
                             y: {{ gradient.centerY|ensure_double_non_negative }}
                         ),
                         startRadius: {{ gradient.startRadius|ensure_double_non_negative }},
-                        endRadius: {{ gradient.endRadius|ensure_double_non_negative }}
+                        endRadius: {{ gradient.endRadius|ensure_double_non_negative }},
+                        radiusUnit: .relativeToHalfMaxDimension
                     )
                     {%- elif gradient.kind == "angular" %}
                     AngularGradient(

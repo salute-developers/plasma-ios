@@ -14,6 +14,7 @@ let package = Package(
             name: "SDDSThemeCore",
             path: "Sources/SDDSThemeCore",
             exclude: ["SDDSThemeCore.h"]
-        )
+        ),
+        .testTarget(name: "SDDSThemeCoreTests", dependencies: ["SDDSThemeCore"])
     ]
 )
